@@ -1,0 +1,26 @@
+#include<iostream>
+using namespace std;
+void swap_numbers()
+{
+	int temp, num1, num2;
+
+	cout << "enter number 1:" << endl;
+	cin >> num1;
+
+	cout << "enter number 2:" << endl;
+	cin >> num2;
+
+	temp = num1;
+	num1 = num2;
+	num2 = temp;
+
+	cout << num1 << endl;
+	cout << num2 << endl;
+}
+int main()
+{
+	swap_numbers();
+
+	return 0;
+
+}
